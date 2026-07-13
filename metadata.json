@@ -1,0 +1,6 @@
+{
+  "name": "LocalBiz Pitch & Site Builder",
+  "description": "An interactive suite to build, customize, and preview local business websites, with a built-in pitch generator, ROI calculator, and objection-handling trainer to master freelance client outreach.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
